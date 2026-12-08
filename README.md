@@ -1,4 +1,4 @@
-[![Chrome Web Store Users](https://img.shields.io/chrome-web-store/users/doikmfpjbcjjimnbablebijofdbgfepb?label=Chrome%20Web%20Store%20users)](https://chromewebstore.google.com/detail/extension-exporter/doikmfpjbcjjimnbablebijofdbgfepb)
+[![Chrome Web Store](https://img.shields.io/badge/Chrome%20Web%20Store-install-blue?logo=googlechrome&logoColor=white)](https://chromewebstore.google.com/detail/extension-exporter/doikmfpjbcjjimnbablebijofdbgfepb)
 [![GitHub Downloads - All Releases](https://img.shields.io/github/downloads/asheroto/Extension-Exporter/total?label=release%20downloads)](https://github.com/asheroto/Extension-Exporter/releases)
 [![Release](https://img.shields.io/github/v/release/asheroto/Extension-Exporter)](https://github.com/asheroto/Extension-Exporter/releases)
 [![GitHub Release Date - Published_At](https://img.shields.io/github/release-date/asheroto/Extension-Exporter)](https://github.com/asheroto/Extension-Exporter/releases)
